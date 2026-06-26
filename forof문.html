@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forans</title>
+</head>
+<body>
+    <script>
+        //for ...of문
+        //배열, 문자열 등의 값을 하나씩 꺼낼때사용합니다.
+        const fruits = ["사과", "바나나", "포도"];
+        for(let i=0; i < fruits.length; i++){
+
+            console.log( fruits[i]);
+
+            
+        }
+
+        for(const fruit of fruits){
+
+            console.log(fruit)
+        }
+
+        for(const i in fruits){
+            console.log(fruits[i])
+        }
+
+        const txt = "Hello";
+        for(const char in txt){
+            console.log(char)
+        }
+
+
+        const user = {
+                name : "민수",
+                age: 20,
+                city: "서울"
+        }
+        for(key in user){
+
+            console.log(user[key])
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>배열메소드</title>
+</head>
+<body>
+    <script>
+        //map
+        //콜백함수를 통해 주어진 3개의 인자(요소갑, 인덱스, 순회하는 대산갱체)를 사용하여 새로운 값(배열)을 만드는 함수
+        //array.map(  (element, index, array) => 실행코드 )
+        //element: 요소값
+        //index: 요소의 인덱스
+        //array: 순회하는 대상 객체
+
+        const fruits = ["사과", "바나나", "포도"];
+
+        const list1 = fruits.map( (fruit) => {
+            return `<li>${fruit}</li>`
+        })
+        console.log(list1);
+
+        //축약
+        const list2 = fruits.map(fruit => `<li>${fruit}</li>`)
+        console.log(list2);
+
+
+        //필터 filter
+        //해성그대로 걸러주는 열할을 하는 함수입ㄴ티다.
+        //array.filter( (element, index, array) => 조건식 )
+
+        let numbers = [1,2,3,4,5];
+
+        let result = numbers.filter(number => number > 3)
+        console.log(result);
+
+
+        //find
+        //조건에 맞는 첫번째 요소를 찾아 반화하는 메서드
+        let result2 = numbers.find(number => number > 3)
+        console.log(result2);
+
+        //객체, json 호라용 필터, 파인드 활용
+        const users = [
+
+            {id: 1, name:"철수", admin: false},
+            {id: 1, name:"민희", admin: false},
+            {id: 1, name:"영화", admin: true},
+            {id: 1, name:"경호", admin: false},
+
+        ]
+
+
+
+        //some : 배열에 조건을 만족하는 요소가 하나라도 있는지 검사하는 메서드(결과 true, false)
+        const hasAdmin = users.some(user => user.admin);
+        console.log(hasAdmin);
+
+
+        //every : 배열의 모든 요소가 조건을 만족하는지 검사하는 메서드(true, false)
+
+
+        //reduce : 배열의 모든 요소를순회하면서 하나의 결과값으로 누적(accumulate)하느 메서드
+        //array,reduce((accumulator, curentValue, index, array) => accumulator+curentValue, 0);
+        const numbers2 = [2, 4, 3, 1];
+        const sum = numbers2.reduce((acc, num) => acc + num, 0);
+        console.log(sum); // 10
+
+        //특정 개수 세기
+
+
+        
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D가변파라미터t</title>
+</head>
+<body>
+    <script>
+            const sum = (...a)=> {
+
+                let result = 0;
+                for(let i in a){
+                    result += a[i];
+
+                }
+                return result;
+            }
+
+            console.log(sum([1,2,3,4,5,6]));
+
+
+            const sum2 = (a)=> {
+
+                let result = 0;
+                for(let i in a){
+                    result += a[i];
+
+                }
+                return result;
+            }
+
+            console.log(sum(1,2,3,4,5,6));
+            console.log(sum2([1,2,3,4,5,6]));
+
+    </script>
+</body>
+</html>
